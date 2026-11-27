@@ -1,18 +1,18 @@
 <!-- Do not put any blank lines, or all hell will break loose! -->
-<svg viewBox="55 99 530 390" preserveAspectRatio="xMidYMid meet">
+<svg id="apu-detailed-svg" viewBox="55 99 530 390" preserveAspectRatio="xMidYMid meet">
   <defs>
     <style><![CDATA[
-      #dsg { font-size: 1em; }
-      .digital   { stroke: #df0000; fill: #df0000; }
-      .analog    { stroke: #005f98; fill: #005f98; }
-      .misc_data { stroke: #a4269c; fill: #a4269c; }
-      .dac_ena   { stroke: #ffa700; fill: #ffa700; }
-      .ch_active { stroke: #17cc00; fill: #17cc00; }
-      .opa50 { opacity: .5; }
-      .fill50 { fill: var(--fg, #000); fill-opacity: .5; }
-      .tabnum { font-feature-settings: "tnum"; }
-      rect.legend { width: 5px; height: 5px; }
-      text.legend { font-size: .7em; }
+      #apu-detailed-svg #dsg { font-size: 1em; }
+      #apu-detailed-svg .digital   { stroke: #df0000; fill: #df0000; }
+      #apu-detailed-svg .analog    { stroke: #005f98; fill: #005f98; }
+      #apu-detailed-svg .misc_data { stroke: #a4269c; fill: #a4269c; }
+      #apu-detailed-svg .dac_ena   { stroke: #ffa700; fill: #ffa700; }
+      #apu-detailed-svg .ch_active { stroke: #17cc00; fill: #17cc00; }
+      #apu-detailed-svg .opa50 { opacity: .5; }
+      #apu-detailed-svg .fill50 { fill: var(--fg, #000); fill-opacity: .5; }
+      #apu-detailed-svg .tabnum { font-feature-settings: "tnum"; }
+      #apu-detailed-svg rect.legend { width: 5px; height: 5px; }
+      #apu-detailed-svg text.legend { font-size: .7em; }
     ]]></style>
     <polygon points="0,-2 0,2 4,0" id="arrow-head"/>
   </defs>

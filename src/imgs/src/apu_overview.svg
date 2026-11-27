@@ -1,26 +1,47 @@
 <!-- Do not put any blank lines, or all hell will break loose! -->
-<svg viewBox="0 0 480 220" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg">
+<svg id="apu-overview-svg" viewBox="0 0 480 220" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <style type="text/css"><![CDATA[
-      text {
+      /*#apu-overview-svg text {
         fill: var(--fg, #000);
         dominant-baseline: middle;
         font-feature-settings: "tnum";
       }
-      .centered { text-anchor: middle; }
+      #apu-overview-svg .centered { text-anchor: middle; }
       .right    { text-anchor: end; }
-      rect, path, use {
+      #apu-overview-svg rect, #apu-overview-svg path, #apu-overview-svg use {
         stroke: var(--fg, #000);
         fill: var(--fg, #000);
       }
-      .inverted {
+      #apu-overview-svg .inverted {
         stroke: var(--bg, #fff);
         fill: var(--bg, #fff);
       }
-      .unfilled {
+      #apu-overview-svg .unfilled {
         fill: none !important;
       }
-      .no-stroke {
+      #apu-overview-svg .no-stroke {
+        stroke: none !important;
+      }*/
+      #mdbook-content text {
+        fill: var(--fg, #000);
+        dominant-baseline: middle;
+        font-feature-settings: "tnum";
+      }
+      #mdbook-content .centered { text-anchor: middle; }
+      .right    { text-anchor: end; }
+      #mdbook-content rect, #mdbook-content path, #mdbook-content use {
+        stroke: var(--fg, #000);
+        fill: var(--fg, #000);
+      }
+      #mdbook-content .inverted {
+        stroke: var(--bg, #fff);
+        fill: var(--bg, #fff);
+      }
+      #mdbook-content .unfilled {
+        fill: none !important;
+      }
+      #mdbook-content .no-stroke {
         stroke: none !important;
       }
     ]]></style>

@@ -5,19 +5,19 @@ tl;dr:
 
 <!-- Styles in <svg> tags apply to the whole page, and we have two on this one. Hoist this to be less confusing. -->
 <style>
-  svg * {
-    stroke: var(--fg);
+  #mdbook-content svg {
+    stroke: var(--fg, #000);
     fill: none;
   }
-  svg > polygon, use, text { fill: var(--fg); }
-  text {
+  #mdbook-content polygon, #mdbook-content use, #mdbook-content text { fill: var(--fg, #000); }
+  #mdbook-content text {
     stroke: none;
     dominant-baseline: middle;
     font-size: .6em;
   }
-  .centered { text-anchor: middle; }
-  .right    { text-anchor: end; }
-  polyline[class], path[class] { fill: none; }
+  #mdbook-content .centered { text-anchor: middle; }
+  #mdbook-content .right    { text-anchor: end; }
+  #mdbook-content polyline[class], #mdbook-content path[class] { fill: none; }
 </style>
 
 <figure>
